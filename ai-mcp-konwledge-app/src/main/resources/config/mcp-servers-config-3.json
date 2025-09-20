@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "mcp-server-csdn": {
+      "command": "java",
+      "args": [
+        "-Dspring.ai.mcp.server.stdio=true",
+        "-Dlogging.level.root=OFF",
+        "-jar",
+        "F:\\java-project\\ai-mcp-knowledge\\mcp-server-csdn-app.jar",
+        "--csdn.api.categories=Java场景面试宝典",
+        "--csdn.api.cookie=UN=m0_72785432; c_dl_um=-; c_dl_prid=1719587675970_433415; c_dl_rid=1729085189738_377096; c_dl_fref=https://so.csdn.net/so/search; c_dl_fpage=/download/tangyang8942/19697604; p_uid=U010000; uuid_tt_dd=10_18809758930-1735697223123-688786; UserName=m0_72785432; UserInfo=e18b604990db4d4da6a37cc04caea4d2; UserToken=e18b604990db4d4da6a37cc04caea4d2; UserNick=m0_72785432; AU=3AC; BT=1744805781743; Hm_ct_6bcd52f51e9b3dce32bec4a3997715ac=6525*1*10_18809758930-1735697223123-688786!5744*1*m0_72785432; __gads=ID=9e5a3bc2e432f0c6:T=1732273451:RT=1757774593:S=ALNI_MbTgm-GJghKEYGd_gCz8-qcfIR02w; __gpi=UID=00000f72607e2ac2:T=1732273451:RT=1757774593:S=ALNI_MY6P7ZtImDrK0CykzzSGINS9-59Hw; __eoi=ID=b3d39b1123400c62:T=1747884418:RT=1757774593:S=AA-AfjZjWMm5vUYjutzryIzK1JC3; FCNEC=%5B%5B%22AKsRol_ApOAOJbvVyHL1s1unSRCpfFAEfU_uw8b5JIY1wq44-6VY2tGtYLwm2RB2Enhi-aITWnlV-zeRBoRmZt1ptFqGgxAdAeMU27zECrOPfdIxf_ISuKrTzCvCRJxvkLisQGDicGd5Eo7OQfMOLRBP7PREQNd3xw%3D%3D%22%5D%5D; fid=20_12754597162-1757836100401-151502; c_ab_test=1; csdn_newcert_m0_72785432=1; _clck=1nrq4bp%5E2%5Efzd%5E0%5E1528; _clsk=iu9kc4%5E1758002388730%5E1%5E0%5Ey.clarity.ms%2Fcollect; dc_session_id=10_1758012996491.416994; c_first_ref=wx.zsxq.com; c_first_page=https%3A//editor.csdn.net/md/; c_segment=2; Hm_lvt_6bcd52f51e9b3dce32bec4a3997715ac=1757836102,1757906046,1758000800,1758013122; HMACCOUNT=15058425E2D89ED5; dc_sid=d7f5763a2c9adae016a6945fe8dc6eda; c_dsid=11_1758013290034.350203; Hm_lpvt_6bcd52f51e9b3dce32bec4a3997715ac=1758013291; c_pref=https%3A//wx.zsxq.com/; c_ref=https%3A//editor.csdn.net/; c_page_id=default; log_Id_pv=6; log_Id_view=86; log_Id_click=13; dc_tos=t2obsv"
+      ]
+    }
+  }
+}

@@ -80,9 +80,6 @@
             <artifactId>ai-mcp-knowledge-trigger</artifactId>
             <version>1.0-SNAPSHOT</version>
         </dependency>
-
-
-
     </dependencies>
 
     <build>
